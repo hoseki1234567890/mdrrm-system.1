@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Activity - MDRRMO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header">
+    <img src="assets/logo.png" alt="Logo">
+    <h1>Municipal Disaster Risk Reduction and Management Office</h1>
+</div>
+
+<div class="nav">
+    <a href="index.html">Dashboard</a>
+    <a href="form.html">Add Activity</a>
+    <a href="records.html">Records</a>
+    <a href="report.html">Annual Report</a>
+</div>
+
+<div class="card">
+    <h2>Add / Edit Activity</h2>
+    <form id="activityForm">
+        <label for="title">Title</label>
+        <input type="text" id="title" required>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+
+        <label for="type">Type / Category</label>
+        <select id="type" required>
+            <option value="">-- Select Type --</option>
+            <option value="Operation">Operation</option>
+            <option value="Training">Training</option>
+            <option value="Seminar / IEC">Seminar / IEC</option>
+            <option value="Meeting">Meeting</option>
+            <option value="Medical Emergency / Accident">Medical Emergency / Accident</option>
+            <option value="Rescue / Evacuation">Rescue / Evacuation</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label for="barangay">Barangay / Location</label>
+        <input type="text" id="barangay" required>
+
+        <label for="personnel">Personnel Involved</label>
+        <input type="text" id="personnel">
+
+        <label for="beneficiaries">Number of Beneficiaries / Participants</label>
+        <input type="number" id="beneficiaries" placeholder="Optional">
+
+        <label for="contactName">Contact Person Name</label>
+        <input type="text" id="contactName">
+
+        <label for="contactAge">Contact Person Age</label>
+        <input type="number" id="contactAge">
+
+        <label for="description">Description / Narrative</label>
+        <textarea id="description" rows="4"></textarea>
+
+        <label for="photos">Upload Photos</label>
+        <input type="file" id="photos" accept="image/*" multiple>
+
+        <button type="submit" class="btn">Save Activity</button>
+    </form>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>

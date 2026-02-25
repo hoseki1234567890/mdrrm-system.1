@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Records - MDRRMO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <img src="assets/logo.png" alt="MDRRMO Logo">
+        <h1>Municipal Disaster Risk Reduction and Management Office</h1>
+    </header>
+
+    <nav class="nav">
+        <a href="index.html">Dashboard</a>
+        <a href="form.html">Add Activity</a>
+        <a href="records.html">Records</a>
+        <a href="report.html">Annual Report</a>
+    </nav>
+
+    <main class="card">
+        <h2>Activity Records (2026)</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Title</th>
+                    <th>Type</th>
+                    <th>Barangay</th>
+                    <th>Personnel</th>
+                    <th>Beneficiaries</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="recordsTable"></tbody>
+        </table>
+    </main>
+
+    <!-- Load only necessary scripts -->
+    <script src="js/storage.js" defer></script>
+    <script src="js/records.js" defer></script>
+
+    <script>
+    const YEAR = 2026;
+
+    document.addEventListener("DOMContentLoaded", () => {
+        const activities = getActivities().filter(a => a.year === YEAR);
+        const table = document.getElementById("recordsTable");
+
+        activities.forEach(a => {
+            const tr = document.createElement("tr");
+
+            tr.innerHTML = `
+                <td>${a.date}</td>
+                <td>${a.title}</td>
+                <td>${a.type}</td>
+                <td>${a.barangay}</td>
+                <td>${a.personnel}</td>
+                <td>${a.beneficiaries}</td>
+                <td>
+                    <button class="btn btn-edit" onclick="editActivity('${a.id}')">Edit</button>
+                    <button class="btn btn-delete" onclick="deleteActivityConfirm('${a.id}')">Delete</button>
+                </td>
+            `;
+
+            table.appendChild(tr);
+        });
+    });
+
+    function editActivity(id) {
+        window.location.href = "form.html?edit=" + id;
+    }
+
+    function deleteActivityConfirm(id) {
+        if (confirm("Delete this activity?")) {
+            deleteActivity(id);
+            location.reload();
+        }
+    }
+    </script>
+
+</body>
+</html>

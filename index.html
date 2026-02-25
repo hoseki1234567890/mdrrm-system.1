@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - MDRRMO</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="header">
+    <img src="assets/logo.png" alt="Logo">
+    <h1>Municipal Disaster Risk Reduction and Management Office</h1>
+</div>
+
+<div class="nav">
+    <a href="index.html">Dashboard</a>
+    <a href="form.html">Add Activity</a>
+    <a href="records.html">Records</a>
+    <a href="report.html">Annual Report</a>
+</div>
+
+<div class="card">
+    <h2>Dashboard Overview (2026)</h2>
+
+    <!-- SUMMARY CARDS -->
+    <div class="dashboard-grid">
+        <div class="stat-card">
+            <h3>Total Activities</h3>
+            <p id="totalActivities">0</p>
+        </div>
+        <div class="stat-card">
+            <h3>Operations</h3>
+            <p id="totalOperations">0</p>
+        </div>
+        <div class="stat-card">
+            <h3>Trainings</h3>
+            <p id="totalTrainings">0</p>
+        </div>
+        <div class="stat-card">
+            <h3>Seminars</h3>
+            <p id="totalSeminars">0</p>
+        </div>
+        <div class="stat-card">
+            <h3>Meetings</h3>
+            <p id="totalMeetings">0</p>
+        </div>
+        <div class="stat-card">
+            <h3>Beneficiaries</h3>
+            <p id="totalBeneficiaries">0</p>
+        </div>
+        <div class="stat-card">
+            <h3>Medical Emergencies</h3>
+            <p id="totalEmergencies">0</p>
+        </div>
+    </div>
+
+    <!-- GRAPHS -->
+    <div class="dashboard-grid">
+        <div class="card">
+            <h3>Activities Per Month</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+        <div class="card">
+            <h3>Activity Type Distribution</h3>
+            <canvas id="pieChart"></canvas>
+        </div>
+    </div>
+
+    <!-- RECENT ACTIVITIES TABLE -->
+    <div class="card">
+        <h3>Recent Activities</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Title</th>
+                    <th>Type</th>
+                    <th>Barangay</th>
+                    <th>Personnel</th>
+                    <th>Beneficiaries</th>
+                </tr>
+            </thead>
+            <tbody id="recentActivities"></tbody>
+        </table>
+    </div>
+
+    <!-- PHOTO GALLERY -->
+    <div class="card">
+        <h3>Recent Activity Photos</h3>
+        <div id="photoGallery" class="report-gallery"></div>
+    </div>
+
+    <!-- QUICK STATS -->
+    <div class="card">
+        <h3>Quick Stats</h3>
+        <ul id="quickStats"></ul>
+    </div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

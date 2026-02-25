@@ -1,0 +1,452 @@
+/* ================= GENERAL ================= */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0822b8;
+  background-color: #fff;
+  line-height: 1.6;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #0822b8;
+}
+
+a:hover {
+  opacity: 0.85;
+}
+
+/* ================= HEADER ================= */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #f2f2f2;
+  border-bottom: 2px solid #0822b8;
+}
+
+.header img {
+  height: 60px;
+  margin-right: 15px;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  color: #0822b8;
+}
+
+/* ================= NAVIGATION ================= */
+.nav {
+  display: flex;
+  gap: 15px;
+  padding: 10px 20px;
+  background-color: #0822b8;
+}
+
+.nav a {
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav a:hover {
+  background-color: #fff;
+  color: #0822b8;
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+  position: relative;
+  background: url('../images/municipal-building.png') no-repeat center bottom;
+  background-size: cover;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+  border-radius: 12px;
+  margin: 20px;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 34, 184, 0.6);
+  z-index: 0;
+  border-radius: 12px;
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-section h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-section p.lead {
+  font-size: 1.2rem;
+}
+
+/* ================= CARDS ================= */
+.card,
+.stat-card,
+.sitrep-card,
+.report-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  margin: 15px 20px;
+}
+
+.card:hover,
+.stat-card:hover,
+.sitrep-card:hover,
+.report-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(8,34,184,0.15);
+}
+
+.card h2,
+.stat-card h3,
+.sitrep-card h5,
+.report-card h5 {
+  color: #0822b8;
+  margin-bottom: 12px;
+}
+
+/* ================= DASHBOARD GRID ================= */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.stat-card {
+  background-color: #fff;
+  border-left: 5px solid #0822b8;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card h3 {
+  margin: 0 0 10px;
+}
+
+/* ================= FORMS ================= */
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+form textarea {
+  resize: vertical;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  background-color: #0822b8;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  margin-top: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #fff;
+  color: #0822b8;
+  border: 1px solid #0822b8;
+}
+
+/* ================= TABLES ================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th,
+table td {
+  padding: 12px 10px;
+  border: 1px solid #e3e6ea;
+  text-align: left;
+  color: #0822b8;
+  border-radius: 6px;
+}
+
+table th {
+  background-color: #f8f9fa;
+  font-weight: 700;
+}
+
+table tr:hover {
+  background-color: #f1f5ff;
+}
+
+/* ================= REPORT / NARRATIVE ================= */
+#narrativeSection p {
+  margin-top: 10px;
+}
+
+/* ================= PHOTO SECTION ================= */
+#photoSection {
+  margin-top: 15px;
+}
+
+#photoSection h4 {
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+#photoSection img {
+  width: 120px;
+  height: 90px;
+  margin: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+/* ================= PHOTO GALLERIES ================= */
+.sitrep-gallery,
+.report-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.sitrep-gallery img,
+.report-gallery img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e3e6ea;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sitrep-gallery img:hover,
+.report-gallery img:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(8,34,184,0.15);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .header h1 {
+    font-size: 1.2rem;
+  }
+
+  table th, table td {
+    font-size: 0.85rem;
+  }
+
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-section p.lead {
+    font-size: 1rem;
+  }
+
+  .sitrep-gallery img,
+  .report-gallery img {
+    height: 140px;
+  }
+}
+
+/* ================= PRINT-FRIENDLY STYLES ================= */
+@media print {
+  /* Hide everything except the report content */
+  body * {
+    visibility: hidden;
+  }
+
+  #reportContent, #reportContent * {
+    visibility: visible;
+  }
+
+  #reportContent {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Remove shadows and background colors */
+  .card, .stat-card, .sitrep-card, .report-card {
+    box-shadow: none !important;
+    background-color: transparent !important;
+  }
+
+  /* Tables: solid black borders for print */
+  table, table th, table td {
+    border: 1px solid #000 !important;
+    color: #000 !important;
+    background-color: transparent !important;
+  }
+
+  table th {
+    font-weight: bold !important;
+  }
+
+  /* ================= FIX PHOTOS FOR PRINT ================= */
+  #photoSection img,
+  .incident-photos .incident-photo {
+    width: 120px !important;
+    height: 90px !important;
+    object-fit: cover !important;
+    border: 1px solid #000 !important;
+    margin: 4px !important;
+    page-break-inside: avoid;
+    display: inline-block;
+    vertical-align: middle;
+  }
+
+  .incident-photos h4 {
+    display: block !important;
+    color: #000 !important;
+    margin-bottom: 5px !important;
+  }
+
+  #narrativeSection p,
+  table tr {
+    page-break-inside: avoid;
+  }
+
+  .btn {
+    display: none !important;
+  }
+
+  body, #reportContent {
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+}
+
+/* ================= DASHBOARD NEW ELEMENTS ================= */
+
+/* Quick Stats */
+#quickStats {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+  color: #0822b8;
+}
+
+#quickStats li {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+/* CHARTS */
+canvas {
+  width: 100% !important;
+  max-height: 300px;
+}
+
+/* RECENT ACTIVITIES TABLE */
+#recentActivities tr:nth-child(even) {
+  background-color: #f9fbff;
+}
+
+#recentActivities tr:hover {
+  background-color: #e6f0ff;
+}
+
+/* PHOTO GALLERY IN DASHBOARD */
+#photoGallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+#photoGallery img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#photoGallery img:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(8,34,184,0.12);
+}
+
+/* ================= RESPONSIVE UPDATES ================= */
+@media (max-width: 768px) {
+  canvas {
+    max-height: 250px;
+  }
+
+  #quickStats li {
+    font-size: 0.9rem;
+  }
+
+  #photoGallery img {
+    width: 100px;
+    height: 75px;
+  }
+}
+
+/* ================= PRINT-FRIENDLY UPDATES FOR DASHBOARD ================= */
+@media print {
+  /* Charts should scale nicely in print */
+  canvas {
+    max-width: 100% !important;
+    max-height: 200px !important;
+    page-break-inside: avoid;
+  }
+
+  #quickStats li {
+    color: #000 !important;
+    font-weight: normal !important;
+  }
+
+  #recentActivities tr {
+    page-break-inside: avoid;
+  }
+
+  #photoGallery img {
+    width: 100px !important;
+    height: 75px !important;
+    border: 1px solid #000 !important;
+    object-fit: cover !important;
+    margin: 3px !important;
+  }
+}

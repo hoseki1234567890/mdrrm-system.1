@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annual Report - MDRRMO</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <img src="assets/logo.png" alt="MDRRMO Logo">
+        <h1>Municipal Disaster Risk Reduction and Management Office</h1>
+    </header>
+
+    <nav class="nav">
+        <a href="index.html">Dashboard</a>
+        <a href="form.html">Add Activity</a>
+        <a href="records.html">Records</a>
+        <a href="report.html">Annual Report</a>
+    </nav>
+
+    <main class="card" id="reportContent">
+
+        <h2 class="center-text">ANNUAL ACCOMPLISHMENT REPORT</h2>
+        <h3 class="center-text">Year 2026</h3>
+
+        <h3>Introduction</h3>
+        <p id="introductionText">
+            The Municipal Disaster Risk Reduction and Management Office conducted various operational,
+            administrative, emergency response, and community-based activities for the year 2026.
+        </p>
+
+        <h3>Summary of Accomplishments</h3>
+        <ul>
+            <li>Total Activities: <span id="rTotalActivities">0</span></li>
+            <li>Total Operations: <span id="rOperations">0</span></li>
+            <li>Total Trainings: <span id="rTrainings">0</span></li>
+            <li>Total Seminars: <span id="rSeminars">0</span></li>
+            <li>Total Meetings: <span id="rMeetings">0</span></li>
+            <li>Total Beneficiaries: <span id="rBeneficiaries">0</span></li>
+        </ul>
+
+        <h3>Detailed Activities</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Title</th>
+                    <th>Type</th>
+                    <th>Location</th>
+                    <th>Personnel</th>
+                    <th>Beneficiaries</th>
+                </tr>
+            </thead>
+            <tbody id="reportTable"></tbody>
+        </table>
+
+        <h3>Narrative Accomplishments</h3>
+        <div id="narrativeSection"></div>
+
+        <h3>Photo Documentation</h3>
+        <div id="photoSection"></div>
+
+        <br>
+        <button class="btn" onclick="window.print()">Print Annual Report</button>
+
+    </main>
+
+    <!-- Only load necessary scripts -->
+    <script src="js/storage.js" defer></script>
+    <script src="js/report.js" defer></script>
+
+</body>
+</html>
